@@ -28,6 +28,7 @@ Webhooks are created in the Discord channel settings under `Integrations` > `Web
 ```sh
 ./main        # start the cron schedule
 ./main -run   # run every script once
+./main -test  # send a Discord webhook test
 ```
 
 ## Docs
