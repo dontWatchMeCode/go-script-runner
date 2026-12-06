@@ -23,7 +23,9 @@ DISCORD_WEBHOOK_URL="https://discord.com/api/webhooks/..."
 CRON_SCHEDULE="*/5 * * * *"
 ```
 
-Create the webhook under `Integrations` > `Webhooks` in the Discord channel settings. The runner uses `bash -e` for files directly in `scripts/` and skips names starting with `_`.
+Create the webhook under `Integrations` > `Webhooks` in the Discord channel settings.
+
+Put a Bash script directly in `scripts/` before running the program. It uses `bash -e` and skips names starting with `_`, including the bundled `_example.sh`.
 
 ## Run
 
