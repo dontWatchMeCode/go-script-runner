@@ -1,8 +1,10 @@
 # Go Script Runner
 
-Runs every script in a folder on a cron schedule, appends the output to `scripts.log`, and posts the result to a Discord webhook.
+Runs Bash scripts from `scripts/` on a cron schedule, logs output to `scripts.log`, and posts results to a Discord webhook.
 
 ## Install
+
+Requires Go 1.20 or later and `make` to build, and Bash to run scripts.
 
 ```sh
 git clone https://github.com/dontWatchMeCode/go-script-runner
@@ -17,11 +19,11 @@ cp .env.example .env
 ```
 
 ```sh
-DISCORD_WEBHOOK_URL="https://discord.com/api/web..."
+DISCORD_WEBHOOK_URL="https://discord.com/api/webhooks/..."
 CRON_SCHEDULE="*/5 * * * *"
 ```
 
-Webhooks are created in the Discord channel settings under `Integrations` > `Webhooks`. Any file in `scripts/` is executed; files starting with `_` are skipped, so they can hold shared helpers.
+Create the webhook under `Integrations` > `Webhooks` in the Discord channel settings. The runner uses `bash -e` for files directly in `scripts/` and skips names starting with `_`.
 
 ## Run
 
