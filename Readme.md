@@ -38,3 +38,7 @@ Put a Bash script directly in `scripts/` before running the program. It uses `ba
 ## Docs
 
 - [Running as a systemd user service](docs/systemd.md)
+
+## License
+
+MIT, see [LICENSE](LICENSE).
